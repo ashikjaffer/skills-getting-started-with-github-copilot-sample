@@ -1,0 +1,21 @@
+.participants-section {
+  margin-top: 1rem;
+  padding-top: 1rem;
+  border-top: 1px solid #e0e0e0;
+}
+
+.participants-list {
+  margin: 0.5rem 0 0 1.5rem;
+  padding: 0;
+  list-style-type: disc;
+}
+
+.participants-list li {
+  margin: 0.25rem 0;
+  color: #555;
+}
+
+.no-participants {
+  margin: 0.5rem 0;
+  color: #999;
+}
